@@ -1,0 +1,156 @@
+/* ==========================================================================
+   Oryx.AI — RTL Stylesheet (Arabic)
+   Mirrors all layout directions for RTL languages
+   ========================================================================== */
+
+/* Base Direction */
+html[dir="rtl"] body {
+    font-family: var(--oryx-font-ar);
+    text-align: right;
+}
+
+/* Header */
+html[dir="rtl"] .oryx-header__inner {
+    flex-direction: row-reverse;
+}
+
+html[dir="rtl"] .oryx-nav {
+    flex-direction: row-reverse;
+}
+
+html[dir="rtl"] .oryx-nav__list {
+    flex-direction: row-reverse;
+}
+
+html[dir="rtl"] .oryx-nav__link::after {
+    left: auto;
+    right: 0;
+}
+
+/* Hero */
+html[dir="rtl"] .oryx-hero__slide {
+    text-align: center;
+}
+
+html[dir="rtl"] .oryx-hero__ctas {
+    flex-direction: row-reverse;
+}
+
+/* Service Cards */
+html[dir="rtl"] .oryx-service-card {
+    text-align: right;
+}
+
+html[dir="rtl"] .oryx-service-card__link {
+    flex-direction: row-reverse;
+}
+
+/* Why Section */
+html[dir="rtl"] .oryx-why__item {
+    text-align: center;
+}
+
+/* Process / Timeline */
+html[dir="rtl"] .oryx-process__timeline {
+    flex-direction: row-reverse;
+}
+
+html[dir="rtl"] .oryx-process__timeline::before {
+    left: 32px;
+    right: 32px;
+}
+
+/* Portfolio */
+html[dir="rtl"] .oryx-portfolio-card__tag {
+    left: auto;
+    right: 0;
+}
+
+html[dir="rtl"] .oryx-portfolio-card__overlay {
+    text-align: right;
+}
+
+/* Blog */
+html[dir="rtl"] .oryx-blog-card__tag {
+    left: auto;
+    right: 12px;
+}
+
+html[dir="rtl"] .oryx-blog-card__body {
+    text-align: right;
+}
+
+html[dir="rtl"] .oryx-blog-card__link {
+    flex-direction: row-reverse;
+}
+
+/* Pricing */
+html[dir="rtl"] .oryx-pricing-card {
+    text-align: right;
+}
+
+html[dir="rtl"] .oryx-pricing-card__feature {
+    flex-direction: row-reverse;
+}
+
+html[dir="rtl"] .oryx-pricing__toggle {
+    flex-direction: row-reverse;
+}
+
+/* Testimonials */
+html[dir="rtl"] .oryx-testimonial-card {
+    text-align: center;
+}
+
+/* Footer */
+html[dir="rtl"] .oryx-footer__grid {
+    direction: rtl;
+}
+
+html[dir="rtl"] .oryx-footer__contact-item {
+    flex-direction: row-reverse;
+    text-align: right;
+}
+
+html[dir="rtl"] .oryx-footer__newsletter {
+    flex-direction: row-reverse;
+}
+
+html[dir="rtl"] .oryx-footer__social {
+    flex-direction: row-reverse;
+}
+
+html[dir="rtl"] .oryx-footer__links {
+    text-align: right;
+}
+
+/* CTA Banner */
+html[dir="rtl"] .oryx-cta-banner__btns {
+    flex-direction: row-reverse;
+}
+
+/* Contact */
+html[dir="rtl"] .oryx-contact__form {
+    text-align: right;
+}
+
+html[dir="rtl"] .oryx-contact__input,
+html[dir="rtl"] .oryx-contact__textarea {
+    text-align: right;
+}
+
+/* Mobile Menu */
+html[dir="rtl"] .oryx-mobile-menu {
+    text-align: center;
+}
+
+/* General Flips */
+html[dir="rtl"] .oryx-container {
+    direction: rtl;
+}
+
+@media (max-width: 768px) {
+    html[dir="rtl"] .oryx-process__timeline {
+        flex-direction: column;
+    }
+}

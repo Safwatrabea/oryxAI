@@ -1,0 +1,83 @@
+<!-- wp:group {"className":"oryx-header","layout":{"type":"default"}} -->
+<div class="wp-block-group oryx-header">
+  <!-- wp:group {"className":"oryx-header__inner","layout":{"type":"flex","justifyContent":"space-between","flexWrap":"nowrap"}} -->
+  <div class="wp-block-group oryx-header__inner">
+
+    <!-- Logo -->
+    <!-- wp:group {"className":"oryx-header__logo","layout":{"type":"flex","flexWrap":"nowrap"}} -->
+    <div class="wp-block-group oryx-header__logo">
+      <!-- wp:html -->
+      <a href="/" class="oryx-header__logo" aria-label="Oryx.AI Home">
+        <svg width="140" height="36" viewBox="0 0 140 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <text x="0" y="28" font-family="Inter, sans-serif" font-weight="800" font-size="28" fill="#FFFFFF">Oryx</text>
+          <circle cx="88" cy="26" r="4" fill="#00F5FF" opacity="1">
+            <animate attributeName="opacity" values="1;0.4;1" dur="2s" repeatCount="indefinite"/>
+          </circle>
+          <text x="96" y="28" font-family="Inter, sans-serif" font-weight="800" font-size="28" fill="#9333EA">AI</text>
+        </svg>
+      </a>
+      <!-- /wp:html -->
+    </div>
+    <!-- /wp:group -->
+
+    <!-- Navigation -->
+    <!-- wp:group {"className":"oryx-nav","layout":{"type":"flex","flexWrap":"nowrap"}} -->
+    <div class="wp-block-group oryx-nav">
+      <!-- wp:html -->
+      <ul class="oryx-nav__list" role="navigation" aria-label="Main Navigation">
+        <li><a href="/" class="oryx-nav__link oryx-nav__link--active" data-lang-content="en">Home</a><a href="/" class="oryx-nav__link oryx-nav__link--active" data-lang-content="ar" style="display:none">الرئيسية</a></li>
+        <li><a href="/about" class="oryx-nav__link" data-lang-content="en">About</a><a href="/about" class="oryx-nav__link" data-lang-content="ar" style="display:none">من نحن</a></li>
+        <li><a href="/services" class="oryx-nav__link" data-lang-content="en">Services</a><a href="/services" class="oryx-nav__link" data-lang-content="ar" style="display:none">الخدمات</a></li>
+        <li><a href="/portfolio" class="oryx-nav__link" data-lang-content="en">Portfolio</a><a href="/portfolio" class="oryx-nav__link" data-lang-content="ar" style="display:none">الأعمال</a></li>
+        <li><a href="/pricing" class="oryx-nav__link" data-lang-content="en">Pricing</a><a href="/pricing" class="oryx-nav__link" data-lang-content="ar" style="display:none">الأسعار</a></li>
+        <li><a href="/blog" class="oryx-nav__link" data-lang-content="en">Blog</a><a href="/blog" class="oryx-nav__link" data-lang-content="ar" style="display:none">المدونة</a></li>
+        <li><a href="/contact" class="oryx-nav__link" data-lang-content="en">Contact</a><a href="/contact" class="oryx-nav__link" data-lang-content="ar" style="display:none">تواصل</a></li>
+      </ul>
+      <!-- /wp:html -->
+
+      <!-- wp:html -->
+      <button class="oryx-header__cta" data-lang-content="en">Get a Free Demo</button>
+      <button class="oryx-header__cta" data-lang-content="ar" style="display:none">احصل على عرض مجاني</button>
+      <!-- /wp:html -->
+
+      <!-- wp:html -->
+      <div class="oryx-lang-switch">
+        <button class="oryx-lang-switch__btn oryx-lang-switch__btn--active" data-lang="en" aria-label="Switch to English">EN</button>
+        <span style="color:var(--oryx-muted)">|</span>
+        <button class="oryx-lang-switch__btn" data-lang="ar" aria-label="التبديل إلى العربية">AR</button>
+      </div>
+      <!-- /wp:html -->
+    </div>
+    <!-- /wp:group -->
+
+    <!-- Hamburger -->
+    <!-- wp:html -->
+    <button class="oryx-hamburger" aria-label="Toggle menu" aria-expanded="false">
+      <span class="oryx-hamburger__line"></span>
+      <span class="oryx-hamburger__line"></span>
+      <span class="oryx-hamburger__line"></span>
+    </button>
+    <!-- /wp:html -->
+
+  </div>
+  <!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+
+<!-- Mobile Menu -->
+<!-- wp:html -->
+<div class="oryx-mobile-menu" role="dialog" aria-label="Mobile Navigation">
+  <a href="/" class="oryx-mobile-menu__link">Home</a>
+  <a href="/about" class="oryx-mobile-menu__link">About</a>
+  <a href="/services" class="oryx-mobile-menu__link">Services</a>
+  <a href="/portfolio" class="oryx-mobile-menu__link">Portfolio</a>
+  <a href="/pricing" class="oryx-mobile-menu__link">Pricing</a>
+  <a href="/blog" class="oryx-mobile-menu__link">Blog</a>
+  <a href="/contact" class="oryx-mobile-menu__link">Contact</a>
+  <div class="oryx-lang-switch" style="margin-top:20px;">
+    <button class="oryx-lang-switch__btn oryx-lang-switch__btn--active" data-lang="en">EN</button>
+    <span style="color:var(--oryx-muted)">|</span>
+    <button class="oryx-lang-switch__btn" data-lang="ar">AR</button>
+  </div>
+</div>
+<!-- /wp:html -->

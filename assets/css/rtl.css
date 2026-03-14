@@ -1,0 +1,100 @@
+/* Direction & base */
+[dir="rtl"],
+html[lang="ar"] {
+    direction: rtl;
+    font-family: 'Cairo', sans-serif;
+    text-align: right;
+}
+
+/* Flip all flex rows */
+[dir="rtl"] .wp-block-columns,
+[dir="rtl"] .wp-block-buttons,
+[dir="rtl"] .oryx-trust-strip,
+[dir="rtl"] .oryx-feature-item,
+[dir="rtl"] .oryx-social-proof,
+[dir="rtl"] .oryx-card-link {
+    flex-direction: row-reverse;
+}
+
+/* Flip padding/margin that uses left/right */
+[dir="rtl"] .wp-block-button__link {
+    padding-left: var(--wp--preset--spacing--50);
+    padding-right: var(--wp--preset--spacing--50);
+}
+
+/* Flip text alignment */
+[dir="rtl"] h1,
+[dir="rtl"] h2,
+[dir="rtl"] h3,
+[dir="rtl"] p:not(.has-text-align-center) {
+    text-align: right;
+}
+
+/* Flip nav */
+[dir="rtl"] .wp-block-navigation {
+    flex-direction: row-reverse;
+}
+
+[dir="rtl"] .wp-block-navigation__container {
+    flex-direction: row-reverse;
+}
+
+/* Flip breadcrumb */
+[dir="rtl"] .oryx-breadcrumb {
+    flex-direction: row-reverse;
+}
+
+[dir="rtl"] .oryx-breadcrumb-separator {
+    transform: scaleX(-1);
+}
+
+/* Flip hero columns */
+[dir="rtl"] .oryx-hero-banner .wp-block-columns,
+[dir="rtl"] .oryx-content-cta .wp-block-columns,
+[dir="rtl"] .oryx-page-section--split .wp-block-columns {
+    flex-direction: row-reverse;
+}
+
+/* Flip form fields */
+[dir="rtl"] input,
+[dir="rtl"] textarea,
+[dir="rtl"] select {
+    text-align: right;
+    direction: rtl;
+}
+
+/* Flip icon positions */
+[dir="rtl"] .oryx-service-icon {
+    margin-right: 0;
+    margin-left: 16px;
+}
+
+[dir="rtl"] .oryx-feature-icon {
+    margin-right: 0;
+    margin-left: 12px;
+}
+
+/* Flip arrows in CTAs (→ becomes ←) */
+[dir="rtl"] .oryx-card-link a::after,
+[dir="rtl"] .oryx-btn-primary .wp-block-button__link::after {
+    content: " ←";
+}
+
+/* Pricing table */
+[dir="rtl"] .oryx-pricing-grid {
+    flex-direction: row-reverse;
+}
+
+[dir="rtl"] .oryx-pricing-feature {
+    flex-direction: row-reverse;
+}
+
+/* FAQ accordion */
+[dir="rtl"] .oryx-faq-toggle {
+    flex-direction: row-reverse;
+}
+
+[dir="rtl"] .oryx-faq-icon {
+    margin-right: auto;
+    margin-left: 0;
+}

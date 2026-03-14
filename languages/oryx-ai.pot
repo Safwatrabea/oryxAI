@@ -1,0 +1,2043 @@
+# Copyright (C) 2026 Oryx.AI Team
+# This file is distributed under the GNU General Public License v2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Oryx.AI 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/theme/oryx-ai-theme\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-03-14T10:41:52+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: oryx-ai\n"
+
+#. Theme Name of the theme
+#: style.css
+#: functions-patterns.php:38
+#: functions.php:302
+msgid "Oryx.AI"
+msgstr ""
+
+#. Theme URI of the theme
+#. Author URI of the theme
+#: style.css
+msgid "https://oryx.ai"
+msgstr ""
+
+#. Description of the theme
+#: style.css
+msgid "A premium AI services agency theme built with Full Site Editing. Features dark glassmorphism design, bilingual AR/EN support, and custom post types for services and portfolio."
+msgstr ""
+
+#. Author of the theme
+#: style.css
+msgid "Oryx.AI Team"
+msgstr ""
+
+#: functions-patterns.php:49
+msgid "About Hero"
+msgstr ""
+
+#: functions-patterns.php:50
+msgid "Full-width hero for the About Us page with team network SVG illustration and animated orbit ring."
+msgstr ""
+
+#: functions-patterns.php:57
+msgid "About Content"
+msgstr ""
+
+#: functions-patterns.php:58
+msgid "Our Story 2-col with stat cards, and Our Values 3 icon cards with violet top-border."
+msgstr ""
+
+#: functions-patterns.php:65
+msgid "About Team"
+msgstr ""
+
+#: functions-patterns.php:66
+msgid "Team member grid with gradient avatars, LinkedIn links, and join CTA strip."
+msgstr ""
+
+#: functions-patterns.php:75
+msgid "Services Hero"
+msgstr ""
+
+#: functions-patterns.php:76
+msgid "Centered hero with CSS dot-grid animation, CTAs, and service category tag strip."
+msgstr ""
+
+#: functions-patterns.php:83
+msgid "Services Full Grid"
+msgstr ""
+
+#: functions-patterns.php:84
+msgid "Filterable services grid with category filter bar and large service cards."
+msgstr ""
+
+#: functions-patterns.php:93
+msgid "Single Service Hero"
+msgstr ""
+
+#: functions-patterns.php:94
+msgid "Split hero with breadcrumb, dynamic title, trust row, and circuit SVG illustration."
+msgstr ""
+
+#: functions-patterns.php:101
+msgid "Single Service Body"
+msgstr ""
+
+#: functions-patterns.php:102
+msgid "What's included checklist, sticky summary card, 4-step timeline, result metrics."
+msgstr ""
+
+#: functions-patterns.php:109
+msgid "Single Service FAQ"
+msgstr ""
+
+#: functions-patterns.php:110
+msgid "Accordion FAQ for service pages with 5 questions and bottom CTA."
+msgstr ""
+
+#: functions-patterns.php:119
+msgid "Pricing Hero"
+msgstr ""
+
+#: functions-patterns.php:120
+msgid "Centered pricing hero with radial violet gradient and monthly/annual toggle."
+msgstr ""
+
+#: functions-patterns.php:127
+msgid "Pricing Table"
+msgstr ""
+
+#: functions-patterns.php:128
+msgid "3-column pricing grid with Pro highlighted, price swap, and comparison table toggle."
+msgstr ""
+
+#: functions-patterns.php:135
+msgid "Pricing FAQ"
+msgstr ""
+
+#: functions-patterns.php:136
+msgid "Accordion FAQ for pricing-specific questions with consultation CTA strip."
+msgstr ""
+
+#: functions-patterns.php:145
+msgid "Archive Hero"
+msgstr ""
+
+#: functions-patterns.php:146
+msgid "Centered hero for the blog/archive page."
+msgstr ""
+
+#: functions-patterns.php:155
+msgid "Portfolio Hero"
+msgstr ""
+
+#: functions-patterns.php:156
+msgid "Centered hero for the portfolio page with gradient glow."
+msgstr ""
+
+#: functions-patterns.php:163
+msgid "Portfolio Grid"
+msgstr ""
+
+#: functions-patterns.php:164
+msgid "Filterable grid displaying case studies."
+msgstr ""
+
+#: functions-patterns.php:173
+msgid "Contact Hero"
+msgstr ""
+
+#: functions-patterns.php:174
+msgid "Split contact hero with trust icons and envelope/AI-circuit SVG illustration."
+msgstr ""
+
+#: functions-patterns.php:181
+msgid "Contact Form"
+msgstr ""
+
+#: functions-patterns.php:182
+msgid "2-col layout with 7-field form, JS validation, success state, and contact details card."
+msgstr ""
+
+#: functions-patterns.php:189
+msgid "Contact Info Strip"
+msgstr ""
+
+#: functions-patterns.php:190
+msgid "3-col info strip with map, response time, satisfaction stats, and social icons."
+msgstr ""
+
+#: functions-patterns.php:199
+msgid "404 Content"
+msgstr ""
+
+#: functions-patterns.php:200
+msgid "404 error page content."
+msgstr ""
+
+#: functions.php:127
+msgid "Primary Menu"
+msgstr ""
+
+#: functions.php:128
+msgid "Footer Menu"
+msgstr ""
+
+#: functions.php:199
+msgctxt "Post Type General Name"
+msgid "Services"
+msgstr ""
+
+#: functions.php:200
+msgctxt "Post Type Singular Name"
+msgid "Service"
+msgstr ""
+
+#: functions.php:201
+#: patterns/single-service-hero.php:22
+msgid "Services"
+msgstr ""
+
+#: functions.php:202
+#: functions.php:219
+msgid "Service"
+msgstr ""
+
+#: functions.php:203
+msgid "Service Archives"
+msgstr ""
+
+#: functions.php:204
+msgid "Service Attributes"
+msgstr ""
+
+#: functions.php:205
+msgid "All Services"
+msgstr ""
+
+#: functions.php:206
+msgid "Add New Service"
+msgstr ""
+
+#: functions.php:207
+#: functions.php:259
+msgid "Add New"
+msgstr ""
+
+#: functions.php:208
+msgid "New Service"
+msgstr ""
+
+#: functions.php:209
+msgid "Edit Service"
+msgstr ""
+
+#: functions.php:210
+msgid "Update Service"
+msgstr ""
+
+#: functions.php:211
+msgid "View Service"
+msgstr ""
+
+#: functions.php:212
+msgid "View Services"
+msgstr ""
+
+#: functions.php:213
+msgid "Search Services"
+msgstr ""
+
+#: functions.php:214
+#: functions.php:265
+msgid "Not found"
+msgstr ""
+
+#: functions.php:215
+#: functions.php:266
+msgid "Not found in Trash"
+msgstr ""
+
+#: functions.php:236
+msgid "Service Categories"
+msgstr ""
+
+#: functions.php:237
+msgid "Service Category"
+msgstr ""
+
+#: functions.php:252
+msgctxt "Post Type General Name"
+msgid "Portfolio"
+msgstr ""
+
+#: functions.php:253
+msgctxt "Post Type Singular Name"
+msgid "Project"
+msgstr ""
+
+#: functions.php:254
+#: patterns/portfolio-hero.php:16
+msgid "Portfolio"
+msgstr ""
+
+#: functions.php:255
+#: functions.php:270
+msgid "Project"
+msgstr ""
+
+#: functions.php:256
+msgid "Project Archives"
+msgstr ""
+
+#: functions.php:257
+msgid "All Projects"
+msgstr ""
+
+#: functions.php:258
+msgid "Add New Project"
+msgstr ""
+
+#: functions.php:260
+msgid "New Project"
+msgstr ""
+
+#: functions.php:261
+msgid "Edit Project"
+msgstr ""
+
+#: functions.php:262
+msgid "Update Project"
+msgstr ""
+
+#: functions.php:263
+msgid "View Project"
+msgstr ""
+
+#: functions.php:264
+msgid "Search Projects"
+msgstr ""
+
+#: functions.php:286
+msgid "Portfolio Categories"
+msgstr ""
+
+#: functions.php:287
+msgid "Portfolio Category"
+msgstr ""
+
+#: functions.php:331
+msgid "AI Automation Services Agency"
+msgstr ""
+
+#: patterns/404-content.php
+msgctxt "Pattern title"
+msgid "404 Error Content"
+msgstr ""
+
+#: patterns/404-content.php
+msgctxt "Pattern description"
+msgid "404 error page content with a simple return home CTA."
+msgstr ""
+
+#: patterns/404-content.php:15
+msgid "404 ERROR"
+msgstr ""
+
+#: patterns/404-content.php:18
+msgid "Page Not "
+msgstr ""
+
+#: patterns/404-content.php:18
+msgid "Found"
+msgstr ""
+
+#: patterns/404-content.php:21
+msgid "The automated future you are looking for does not exist on this URL."
+msgstr ""
+
+#: patterns/404-content.php:25
+msgid "Return to Homepage"
+msgstr ""
+
+#: patterns/about-content.php
+msgctxt "Pattern title"
+msgid "About Content"
+msgstr ""
+
+#: patterns/about-content.php
+msgctxt "Pattern description"
+msgid "About page content — Our Story with stat cards, and Our Values with icon cards."
+msgstr ""
+
+#: patterns/about-content.php:18
+msgid "Our Story"
+msgstr ""
+
+#: patterns/about-content.php:20
+msgid "Built by engineers who got tired of manual work"
+msgstr ""
+
+#: patterns/about-content.php:23
+msgid "Oryx.AI started in 2022 when three engineers — frustrated by the hours lost to repetitive tasks — decided to build the automation infrastructure they always wished existed. What started as internal tooling quickly became a full-service AI agency."
+msgstr ""
+
+#: patterns/about-content.php:26
+msgid "Today we serve clients across Saudi Arabia, the UAE, and beyond — from early-stage startups to enterprise organisations. Our solutions span AI agents, custom language models, voice interfaces, and end-to-end workflow automation."
+msgstr ""
+
+#: patterns/about-content.php:29
+msgid "We believe AI should be accessible, practical, and fast to deploy. Every solution we build is designed to go live in days — not months — and to deliver measurable results from week one."
+msgstr ""
+
+#: patterns/about-content.php:36
+msgid "Projects Delivered"
+msgstr ""
+
+#: patterns/about-content.php:40
+#: patterns/contact-info.php:36
+msgid "Client Satisfaction"
+msgstr ""
+
+#: patterns/about-content.php:44
+msgid "Avg. Deploy Time"
+msgstr ""
+
+#: patterns/about-content.php:48
+msgid "Expert Engineers"
+msgstr ""
+
+#: patterns/about-content.php:55
+msgid "What Drives Us"
+msgstr ""
+
+#: patterns/about-content.php:56
+msgid "Three principles guide every project we take on"
+msgstr ""
+
+#: patterns/about-content.php:67
+msgid "Precision"
+msgstr ""
+
+#: patterns/about-content.php:68
+msgid "We build exactly what's needed, nothing more. Bloated software slows teams down — we strip every solution to its essential intelligence."
+msgstr ""
+
+#: patterns/about-content.php:77
+msgid "Speed"
+msgstr ""
+
+#: patterns/about-content.php:78
+msgid "From brief to live in days, not months. We use battle-tested stacks and clear processes so your AI system is generating value faster than you expected."
+msgstr ""
+
+#: patterns/about-content.php:88
+msgid "Partnership"
+msgstr ""
+
+#: patterns/about-content.php:89
+msgid "We're your AI team, not just a vendor. We embed into your goals, speak your language, and measure our success by your results — not just delivery milestones."
+msgstr ""
+
+#: patterns/about-hero.php
+msgctxt "Pattern title"
+msgid "About Hero"
+msgstr ""
+
+#: patterns/about-hero.php
+msgctxt "Pattern description"
+msgid "Full-width hero for the About Us page with team SVG illustration and animated orbit."
+msgstr ""
+
+#: patterns/about-hero.php:18
+msgid "Who We Are"
+msgstr ""
+
+#: patterns/about-hero.php:20
+msgid "The team behind your AI transformation"
+msgstr ""
+
+#: patterns/about-hero.php:23
+msgid "We are a collective of AI engineers, automation architects, and product thinkers based in Riyadh. We don't just build software — we reshape how businesses operate in the age of artificial intelligence."
+msgstr ""
+
+#: patterns/about-hero.php:27
+msgid "Meet The Team"
+msgstr ""
+
+#: patterns/about-team.php
+msgctxt "Pattern title"
+msgid "About Team"
+msgstr ""
+
+#: patterns/about-team.php
+msgctxt "Pattern description"
+msgid "Team member grid with gradient avatar placeholders, roles, and LinkedIn links."
+msgstr ""
+
+#: patterns/about-team.php:14
+msgid "The People"
+msgstr ""
+
+#: patterns/about-team.php:15
+msgid "The People Behind Oryx.AI"
+msgstr ""
+
+#: patterns/about-team.php:16
+msgid "Engineers, designers, and strategists — all obsessed with intelligent automation."
+msgstr ""
+
+#: patterns/about-team.php:22
+msgid "Faris Al-Otaibi"
+msgstr ""
+
+#: patterns/about-team.php:23
+msgid "CEO & AI Architect"
+msgstr ""
+
+#: patterns/about-team.php:24
+msgid "10+ years building enterprise AI systems across finance and logistics."
+msgstr ""
+
+#: patterns/about-team.php:25
+msgid "LinkedIn profile of Faris Al-Otaibi"
+msgstr ""
+
+#: patterns/about-team.php:32
+msgid "Layla Hassan"
+msgstr ""
+
+#: patterns/about-team.php:33
+msgid "Head of Automation"
+msgstr ""
+
+#: patterns/about-team.php:34
+msgid "n8n & Make expert. Built 200+ production workflows across GCC markets."
+msgstr ""
+
+#: patterns/about-team.php:35
+msgid "LinkedIn profile of Layla Hassan"
+msgstr ""
+
+#: patterns/about-team.php:42
+msgid "Omar Khaled"
+msgstr ""
+
+#: patterns/about-team.php:43
+msgid "LLM Engineer"
+msgstr ""
+
+#: patterns/about-team.php:44
+msgid "Specialist in fine-tuning and deploying custom GPT models for enterprise clients."
+msgstr ""
+
+#: patterns/about-team.php:45
+msgid "LinkedIn profile of Omar Khaled"
+msgstr ""
+
+#: patterns/about-team.php:52
+msgid "Nora Al-Rashidi"
+msgstr ""
+
+#: patterns/about-team.php:53
+msgid "Product & Growth Lead"
+msgstr ""
+
+#: patterns/about-team.php:54
+msgid "Bridges client needs and engineering reality — shapes every product before a line of code is written."
+msgstr ""
+
+#: patterns/about-team.php:55
+msgid "LinkedIn profile of Nora Al-Rashidi"
+msgstr ""
+
+#: patterns/about-team.php:64
+msgid "Want to join the team?"
+msgstr ""
+
+#: patterns/about-team.php:66
+msgid "View Open Roles"
+msgstr ""
+
+#: patterns/archive-hero.php
+msgctxt "Pattern title"
+msgid "Archive Hero"
+msgstr ""
+
+#: patterns/archive-hero.php
+msgctxt "Pattern description"
+msgid "Centered hero for the blog/archive page."
+msgstr ""
+
+#: patterns/archive-hero.php:15
+msgid "BLOG"
+msgstr ""
+
+#: patterns/archive-hero.php:18
+msgid "Latest "
+msgstr ""
+
+#: patterns/archive-hero.php:18
+msgid "Insights"
+msgstr ""
+
+#: patterns/archive-hero.php:21
+msgid "Expert articles on AI automation, chatbots, and workflow optimization"
+msgstr ""
+
+#: patterns/contact-form.php
+msgctxt "Pattern title"
+msgid "Contact Form"
+msgstr ""
+
+#: patterns/contact-form.php
+msgctxt "Pattern description"
+msgid "2-col contact section — styled form (left) + contact details card (right). Vanilla JS validation + success state."
+msgstr ""
+
+#: patterns/contact-form.php:18
+msgid "Send Us a Message"
+msgstr ""
+
+#: patterns/contact-form.php:20
+msgid "Contact form"
+msgstr ""
+
+#: patterns/contact-form.php:25
+msgid "الاسم الكامل"
+msgstr ""
+
+#: patterns/contact-form.php:25
+msgid "Full Name"
+msgstr ""
+
+#: patterns/contact-form.php:27
+msgid "e.g. Ahmed Al-Rashidi"
+msgstr ""
+
+#: patterns/contact-form.php:28
+msgid "مثال: أحمد الراشدي"
+msgstr ""
+
+#: patterns/contact-form.php:33
+msgid "البريد الإلكتروني"
+msgstr ""
+
+#: patterns/contact-form.php:33
+msgid "Email Address"
+msgstr ""
+
+#: patterns/contact-form.php:35
+msgid "you@company.com"
+msgstr ""
+
+#: patterns/contact-form.php:36
+msgid "بريدك@شركتك.com"
+msgstr ""
+
+#: patterns/contact-form.php:44
+msgid "اسم الشركة"
+msgstr ""
+
+#: patterns/contact-form.php:44
+msgid "Company Name"
+msgstr ""
+
+#: patterns/contact-form.php:46
+msgid "Your company"
+msgstr ""
+
+#: patterns/contact-form.php:47
+msgid "اسم شركتك"
+msgstr ""
+
+#: patterns/contact-form.php:51
+msgid "الجوال / واتساب"
+msgstr ""
+
+#: patterns/contact-form.php:51
+msgid "Phone / WhatsApp"
+msgstr ""
+
+#: patterns/contact-form.php:53
+msgid "+966 5X XXX XXXX"
+msgstr ""
+
+#: patterns/contact-form.php:54
+msgid "966+5X XXX XXXX"
+msgstr ""
+
+#: patterns/contact-form.php:61
+msgid "الخدمة المطلوبة"
+msgstr ""
+
+#: patterns/contact-form.php:61
+msgid "Service Interested In"
+msgstr ""
+
+#: patterns/contact-form.php:63
+msgid "— Select a service —"
+msgstr ""
+
+#: patterns/contact-form.php:64
+#: patterns/portfolio-grid.php:31
+#: patterns/portfolio-grid.php:75
+#: patterns/pricing-table.php:116
+#: patterns/services-grid-full.php:34
+#: patterns/services-hero.php:35
+msgid "AI Agents"
+msgstr ""
+
+#: patterns/contact-form.php:65
+#: patterns/pricing-table.php:113
+msgid "AI Chatbot"
+msgstr ""
+
+#: patterns/contact-form.php:66
+msgid "Workflow Automation"
+msgstr ""
+
+#: patterns/contact-form.php:67
+#: patterns/pricing-table.php:115
+#: patterns/services-grid-full.php:21
+#: patterns/services-grid-full.php:97
+#: patterns/services-hero.php:38
+msgid "Custom GPT"
+msgstr ""
+
+#: patterns/contact-form.php:68
+#: patterns/portfolio-grid.php:21
+#: patterns/portfolio-grid.php:64
+#: patterns/pricing-table.php:117
+#: patterns/services-grid-full.php:22
+#: patterns/services-grid-full.php:118
+#: patterns/services-hero.php:39
+msgid "Voice AI"
+msgstr ""
+
+#: patterns/contact-form.php:69
+msgid "Full AI Stack"
+msgstr ""
+
+#: patterns/contact-form.php:70
+msgid "Not Sure Yet"
+msgstr ""
+
+#: patterns/contact-form.php:75
+msgid "الخطة"
+msgstr ""
+
+#: patterns/contact-form.php:75
+msgid "Plan"
+msgstr ""
+
+#: patterns/contact-form.php:77
+msgid "— Select a plan —"
+msgstr ""
+
+#: patterns/contact-form.php:78
+#: patterns/pricing-table.php:24
+#: patterns/pricing-table.php:107
+msgid "Starter"
+msgstr ""
+
+#: patterns/contact-form.php:79
+#: patterns/pricing-table.php:48
+#: patterns/pricing-table.php:108
+msgid "Pro"
+msgstr ""
+
+#: patterns/contact-form.php:80
+#: patterns/pricing-table.php:73
+#: patterns/pricing-table.php:109
+msgid "Enterprise"
+msgstr ""
+
+#: patterns/contact-form.php:81
+msgid "Custom / Not Sure"
+msgstr ""
+
+#: patterns/contact-form.php:88
+msgid "وصف المشروع"
+msgstr ""
+
+#: patterns/contact-form.php:88
+msgid "Message / Project Description"
+msgstr ""
+
+#: patterns/contact-form.php:90
+msgid "Tell us about your project, your goals, and any timeline constraints..."
+msgstr ""
+
+#: patterns/contact-form.php:91
+msgid "أخبرنا عن مشروعك وأهدافك وأي قيود على الجدول الزمني..."
+msgstr ""
+
+#: patterns/contact-form.php:97
+msgid "كيف عرفت عنا؟"
+msgstr ""
+
+#: patterns/contact-form.php:97
+msgid "How did you hear about us?"
+msgstr ""
+
+#: patterns/contact-form.php:99
+msgid "— Select —"
+msgstr ""
+
+#: patterns/contact-form.php:100
+msgid "Google"
+msgstr ""
+
+#: patterns/contact-form.php:101
+msgid "LinkedIn"
+msgstr ""
+
+#: patterns/contact-form.php:102
+msgid "Referral"
+msgstr ""
+
+#: patterns/contact-form.php:103
+msgid "Social Media"
+msgstr ""
+
+#: patterns/contact-form.php:104
+msgid "Other"
+msgstr ""
+
+#: patterns/contact-form.php:109
+msgid "Send Message →"
+msgstr ""
+
+#: patterns/contact-form.php:113
+msgid "Your data is safe. We never share your info."
+msgstr ""
+
+#: patterns/contact-form.php:121
+msgid "Message sent!"
+msgstr ""
+
+#: patterns/contact-form.php:122
+msgid "We'll be in touch within 24 hours. Watch your inbox!"
+msgstr ""
+
+#: patterns/contact-form.php:129
+msgid "Other ways to reach us"
+msgstr ""
+
+#: patterns/contact-form.php:150
+msgid "Location"
+msgstr ""
+
+#: patterns/contact-form.php:151
+#: patterns/contact-info.php:21
+msgid "Riyadh, Saudi Arabia"
+msgstr ""
+
+#: patterns/contact-form.php:156
+msgid "Office Hours"
+msgstr ""
+
+#: patterns/contact-form.php:157
+msgid "Sun–Thu, 9am–6pm GST"
+msgstr ""
+
+#: patterns/contact-form.php:163
+msgid "Emergency / Urgent project?"
+msgstr ""
+
+#: patterns/contact-form.php:166
+msgid "WhatsApp Us Now"
+msgstr ""
+
+#: patterns/contact-hero.php
+msgctxt "Pattern title"
+msgid "Contact Hero"
+msgstr ""
+
+#: patterns/contact-hero.php
+msgctxt "Pattern description"
+msgid "Split-layout contact hero with SVG envelope/AI illustration and trust icons."
+msgstr ""
+
+#: patterns/contact-hero.php:18
+msgid "Get In Touch"
+msgstr ""
+
+#: patterns/contact-hero.php:20
+msgid "Let's build your AI system together"
+msgstr ""
+
+#: patterns/contact-hero.php:23
+msgid "Tell us about your project and we'll get back to you within 24 hours with a personalised plan. No sales pitch — just an honest conversation about what AI can do for your business."
+msgstr ""
+
+#: patterns/contact-hero.php:28
+msgid "Reply within 24 hours"
+msgstr ""
+
+#: patterns/contact-hero.php:32
+msgid "Arabic & English support"
+msgstr ""
+
+#: patterns/contact-hero.php:36
+msgid "NDA available on request"
+msgstr ""
+
+#: patterns/contact-info.php
+msgctxt "Pattern title"
+msgid "Contact Info Strip"
+msgstr ""
+
+#: patterns/contact-info.php
+msgctxt "Pattern description"
+msgid "Full-width 3-column info strip — map, response time stat, satisfaction stat, social row."
+msgstr ""
+
+#: patterns/contact-info.php:12
+msgid "Contact information strip"
+msgstr ""
+
+#: patterns/contact-info.php:18
+msgid "Location map placeholder"
+msgstr ""
+
+#: patterns/contact-info.php:22
+msgid "King Fahd District, Riyadh 12262"
+msgstr ""
+
+#: patterns/contact-info.php:27
+msgid "< 24hrs"
+msgstr ""
+
+#: patterns/contact-info.php:28
+msgid "Average Response Time"
+msgstr ""
+
+#: patterns/contact-info.php:29
+msgid "We reply to every enquiry within one business day — usually much faster."
+msgstr ""
+
+#: patterns/contact-info.php:35
+msgid "5 stars"
+msgstr ""
+
+#: patterns/contact-info.php:37
+msgid "Rated by 120+ clients across KSA, UAE, and Egypt."
+msgstr ""
+
+#: patterns/contact-info.php:52
+msgid "Automate. Accelerate. Dominate."
+msgstr ""
+
+#: patterns/hero-slide.php
+msgctxt "Pattern title"
+msgid "Hero Slide"
+msgstr ""
+
+#: patterns/hero-slide.php
+msgctxt "Pattern description"
+msgid "Full-screen hero section with animated slider, particle background, and bilingual CTAs."
+msgstr ""
+
+#: patterns/language-switcher.php
+msgctxt "Pattern title"
+msgid "Language Switcher"
+msgstr ""
+
+#: patterns/language-switcher.php
+msgctxt "Pattern description"
+msgid "Compact pill toggle in the header: [AR | EN]. Works with both Polylang and WPML."
+msgstr ""
+
+#: patterns/portfolio-grid.php
+msgctxt "Pattern title"
+msgid "Portfolio Grid"
+msgstr ""
+
+#: patterns/portfolio-grid.php
+msgctxt "Pattern description"
+msgid "Filterable portfolio grid displaying case studies."
+msgstr ""
+
+#: patterns/portfolio-grid.php:16
+msgid "Filter portfolio by category"
+msgstr ""
+
+#: patterns/portfolio-grid.php:17
+#: patterns/services-grid-full.php:17
+msgid "All"
+msgstr ""
+
+#: patterns/portfolio-grid.php:18
+#: patterns/services-grid-full.php:18
+msgid "Agents"
+msgstr ""
+
+#: patterns/portfolio-grid.php:19
+#: patterns/services-grid-full.php:19
+#: patterns/services-grid-full.php:55
+#: patterns/services-hero.php:36
+msgid "Chatbots"
+msgstr ""
+
+#: patterns/portfolio-grid.php:20
+#: patterns/services-grid-full.php:20
+#: patterns/services-grid-full.php:76
+#: patterns/services-hero.php:37
+msgid "Workflows"
+msgstr ""
+
+#: patterns/portfolio-grid.php:32
+msgid "E-commerce AI Support Agent"
+msgstr ""
+
+#: patterns/portfolio-grid.php:33
+msgid "85% faster response time"
+msgstr ""
+
+#: patterns/portfolio-grid.php:34
+#: patterns/portfolio-grid.php:45
+#: patterns/portfolio-grid.php:56
+#: patterns/portfolio-grid.php:67
+#: patterns/portfolio-grid.php:78
+#: patterns/portfolio-grid.php:89
+msgid "View Case"
+msgstr ""
+
+#: patterns/portfolio-grid.php:42
+#: patterns/portfolio-grid.php:86
+msgid "Chatbot"
+msgstr ""
+
+#: patterns/portfolio-grid.php:43
+msgid "Banking Virtual Assistant"
+msgstr ""
+
+#: patterns/portfolio-grid.php:44
+msgid "60% lead conversion"
+msgstr ""
+
+#: patterns/portfolio-grid.php:53
+msgid "Workflow"
+msgstr ""
+
+#: patterns/portfolio-grid.php:54
+msgid "HR Onboarding Automation"
+msgstr ""
+
+#: patterns/portfolio-grid.php:55
+msgid "200 hrs/month saved"
+msgstr ""
+
+#: patterns/portfolio-grid.php:65
+msgid "Call Center Voice Bot"
+msgstr ""
+
+#: patterns/portfolio-grid.php:66
+msgid "90% call resolution"
+msgstr ""
+
+#: patterns/portfolio-grid.php:76
+msgid "Real Estate Lead Qualifier"
+msgstr ""
+
+#: patterns/portfolio-grid.php:77
+msgid "45% qualified leads"
+msgstr ""
+
+#: patterns/portfolio-grid.php:87
+msgid "Healthcare Triage Bot"
+msgstr ""
+
+#: patterns/portfolio-grid.php:88
+msgid "70% wait times"
+msgstr ""
+
+#: patterns/portfolio-hero.php
+msgctxt "Pattern title"
+msgid "Portfolio Hero"
+msgstr ""
+
+#: patterns/portfolio-hero.php
+msgctxt "Pattern description"
+msgid "Centered hero for the portfolio page with bilingual text and gradient glow."
+msgstr ""
+
+#: patterns/portfolio-hero.php:18
+msgid "Our "
+msgstr ""
+
+#: patterns/portfolio-hero.php:18
+msgid "Case Studies"
+msgstr ""
+
+#: patterns/portfolio-hero.php:21
+msgid "See how we've helped businesses transform with AI automation"
+msgstr ""
+
+#: patterns/pricing-faq.php
+msgctxt "Pattern title"
+msgid "Pricing FAQ"
+msgstr ""
+
+#: patterns/pricing-faq.php
+msgctxt "Pattern description"
+msgid "Accordion FAQ specifically for pricing questions."
+msgstr ""
+
+#: patterns/pricing-faq.php:15
+msgid "Pricing Questions"
+msgstr ""
+
+#: patterns/pricing-faq.php:16
+msgid "Common questions about our plans and billing"
+msgstr ""
+
+#: patterns/pricing-faq.php:22
+msgid "Can I switch plans later?"
+msgstr ""
+
+#: patterns/pricing-faq.php:25
+msgid "Yes. You can upgrade or adjust your plan at any time. Upgrades take effect immediately and we'll pro-rate the difference. Downgrades take effect at your next billing cycle."
+msgstr ""
+
+#: patterns/pricing-faq.php:30
+msgid "Is there a setup fee?"
+msgstr ""
+
+#: patterns/pricing-faq.php:33
+msgid "No setup fee on Starter and Pro plans. Enterprise plans may include a one-time onboarding fee depending on project scope — this will always be discussed and agreed upfront before any work begins."
+msgstr ""
+
+#: patterns/pricing-faq.php:38
+msgid "What payment methods do you accept?"
+msgstr ""
+
+#: patterns/pricing-faq.php:41
+msgid "We accept bank transfer (IBAN), credit/debit card, and corporate invoicing. All transactions are processed in USD or SAR. VAT receipts are provided for Saudi entities."
+msgstr ""
+
+#: patterns/pricing-faq.php:46
+msgid "Do you offer a free trial?"
+msgstr ""
+
+#: patterns/pricing-faq.php:49
+msgid "We offer a free 30-minute strategy call where we map your use case and propose the right solution. We don't offer free product trials as every build is custom — but you won't pay until you see and approve the technical blueprint."
+msgstr ""
+
+#: patterns/pricing-faq.php:54
+msgid "What's included in onboarding?"
+msgstr ""
+
+#: patterns/pricing-faq.php:57
+msgid "All plans include a 14-day onboarding period covering: live system handover, team training session, documentation, and a direct support channel with your assigned engineer. Pro and Enterprise plans extend this to 30 days."
+msgstr ""
+
+#: patterns/pricing-faq.php:64
+msgid "Not sure which plan?"
+msgstr ""
+
+#: patterns/pricing-faq.php:66
+msgid "Book a free consultation"
+msgstr ""
+
+#: patterns/pricing-hero.php
+msgctxt "Pattern title"
+msgid "Pricing Hero"
+msgstr ""
+
+#: patterns/pricing-hero.php
+msgctxt "Pattern description"
+msgid "Centered pricing page hero with radial gradient background and monthly/annual toggle."
+msgstr ""
+
+#: patterns/pricing-hero.php:16
+msgid "Transparent Pricing"
+msgstr ""
+
+#: patterns/pricing-hero.php:18
+msgid "Simple plans. Serious AI."
+msgstr ""
+
+#: patterns/pricing-hero.php:21
+msgid "No hidden fees. No lock-in contracts. Cancel anytime."
+msgstr ""
+
+#: patterns/pricing-hero.php:25
+msgid "Pricing period selector"
+msgstr ""
+
+#: patterns/pricing-hero.php:27
+msgid "Monthly"
+msgstr ""
+
+#: patterns/pricing-hero.php:33
+msgid "Annual"
+msgstr ""
+
+#: patterns/pricing-hero.php:34
+msgid "Save 20%"
+msgstr ""
+
+#: patterns/pricing-table.php
+msgctxt "Pattern title"
+msgid "Pricing Table"
+msgstr ""
+
+#: patterns/pricing-table.php
+msgctxt "Pattern description"
+msgid "3-column pricing grid (Starter/Pro/Enterprise) with monthly/annual price swap, feature comparison table."
+msgstr ""
+
+#: patterns/pricing-table.php:17
+msgid "Pricing Plans"
+msgstr ""
+
+#: patterns/pricing-table.php:27
+#: patterns/pricing-table.php:51
+msgid "/ month"
+msgstr ""
+
+#: patterns/pricing-table.php:29
+msgid "Perfect for small businesses getting started with AI"
+msgstr ""
+
+#: patterns/pricing-table.php:32
+msgid "1 AI Chatbot setup"
+msgstr ""
+
+#: patterns/pricing-table.php:33
+msgid "Basic n8n workflow (up to 3 automations)"
+msgstr ""
+
+#: patterns/pricing-table.php:34
+msgid "WhatsApp or website integration"
+msgstr ""
+
+#: patterns/pricing-table.php:35
+msgid "Arabic + English support"
+msgstr ""
+
+#: patterns/pricing-table.php:36
+msgid "14-day onboarding support"
+msgstr ""
+
+#: patterns/pricing-table.php:37
+msgid "Custom GPT training"
+msgstr ""
+
+#: patterns/pricing-table.php:40
+msgid "Get Started"
+msgstr ""
+
+#: patterns/pricing-table.php:46
+msgid "Most Popular"
+msgstr ""
+
+#: patterns/pricing-table.php:53
+msgid "For growing teams that need real AI power"
+msgstr ""
+
+#: patterns/pricing-table.php:56
+msgid "Everything in Starter"
+msgstr ""
+
+#: patterns/pricing-table.php:57
+msgid "Custom GPT trained on your data"
+msgstr ""
+
+#: patterns/pricing-table.php:58
+msgid "Up to 3 AI Agents"
+msgstr ""
+
+#: patterns/pricing-table.php:59
+msgid "n8n + Make workflow suite (unlimited)"
+msgstr ""
+
+#: patterns/pricing-table.php:60
+msgid "CRM & email integration"
+msgstr ""
+
+#: patterns/pricing-table.php:61
+msgid "Voice AI (basic)"
+msgstr ""
+
+#: patterns/pricing-table.php:62
+msgid "Priority support (24hr response)"
+msgstr ""
+
+#: patterns/pricing-table.php:63
+msgid "Monthly performance report"
+msgstr ""
+
+#: patterns/pricing-table.php:66
+msgid "Start with Pro"
+msgstr ""
+
+#: patterns/pricing-table.php:75
+msgid "Custom"
+msgstr ""
+
+#: patterns/pricing-table.php:77
+msgid "Full AI stack for large organisations"
+msgstr ""
+
+#: patterns/pricing-table.php:80
+msgid "Everything in Pro"
+msgstr ""
+
+#: patterns/pricing-table.php:81
+msgid "Dedicated AI engineer"
+msgstr ""
+
+#: patterns/pricing-table.php:82
+msgid "Advanced Voice AI system"
+msgstr ""
+
+#: patterns/pricing-table.php:83
+msgid "Custom LLM fine-tuning"
+msgstr ""
+
+#: patterns/pricing-table.php:84
+msgid "Multi-language (5+ languages)"
+msgstr ""
+
+#: patterns/pricing-table.php:85
+msgid "SLA guarantee"
+msgstr ""
+
+#: patterns/pricing-table.php:86
+msgid "White-label option"
+msgstr ""
+
+#: patterns/pricing-table.php:87
+msgid "On-site training available"
+msgstr ""
+
+#: patterns/pricing-table.php:90
+msgid "Contact Sales"
+msgstr ""
+
+#: patterns/pricing-table.php:99
+msgid "See full feature comparison"
+msgstr ""
+
+#: patterns/pricing-table.php:106
+msgid "Feature"
+msgstr ""
+
+#: patterns/pricing-table.php:114
+msgid "n8n Workflows"
+msgstr ""
+
+#: patterns/pricing-table.php:114
+#: patterns/pricing-table.php:116
+msgid "Up to 3"
+msgstr ""
+
+#: patterns/pricing-table.php:114
+#: patterns/pricing-table.php:116
+msgid "Unlimited"
+msgstr ""
+
+#: patterns/pricing-table.php:117
+msgid "Basic"
+msgstr ""
+
+#: patterns/pricing-table.php:117
+msgid "Advanced"
+msgstr ""
+
+#: patterns/pricing-table.php:118
+msgid "Dedicated Engineer"
+msgstr ""
+
+#: patterns/pricing-table.php:119
+msgid "SLA Guarantee"
+msgstr ""
+
+#: patterns/pricing-table.php:120
+msgid "White-label Option"
+msgstr ""
+
+#: patterns/pricing-table.php:121
+msgid "Support Response"
+msgstr ""
+
+#: patterns/pricing-table.php:121
+msgid "48 hrs"
+msgstr ""
+
+#: patterns/pricing-table.php:121
+msgid "24 hrs"
+msgstr ""
+
+#: patterns/pricing-table.php:121
+msgid "4 hrs"
+msgstr ""
+
+#: patterns/service-card.php
+msgctxt "Pattern title"
+msgid "Service Card Grid"
+msgstr ""
+
+#: patterns/service-card.php
+msgctxt "Pattern description"
+msgid "A grid of 5 AI service cards with icons, titles, and descriptions."
+msgstr ""
+
+#: patterns/services-grid-full.php
+msgctxt "Pattern title"
+msgid "Services Full Grid"
+msgstr ""
+
+#: patterns/services-grid-full.php
+msgctxt "Pattern description"
+msgid "Full filterable services grid — JS filter bar, large cards with features and delivery badge."
+msgstr ""
+
+#: patterns/services-grid-full.php:16
+msgid "Filter services by category"
+msgstr ""
+
+#: patterns/services-grid-full.php:36
+msgid "AI Agents & Automation"
+msgstr ""
+
+#: patterns/services-grid-full.php:37
+msgid "Autonomous intelligent agents that handle tasks end-to-end — customer support, lead qualification, data extraction, and more — around the clock without human intervention."
+msgstr ""
+
+#: patterns/services-grid-full.php:39
+msgid "Multi-step reasoning agents"
+msgstr ""
+
+#: patterns/services-grid-full.php:40
+msgid "Tool-use & API integration"
+msgstr ""
+
+#: patterns/services-grid-full.php:41
+msgid "Arabic & English language support"
+msgstr ""
+
+#: patterns/services-grid-full.php:44
+#: patterns/services-grid-full.php:65
+#: patterns/services-grid-full.php:86
+#: patterns/services-grid-full.php:107
+#: patterns/services-grid-full.php:128
+msgid "Learn More"
+msgstr ""
+
+#: patterns/services-grid-full.php:45
+msgid "Live in 7 days"
+msgstr ""
+
+#: patterns/services-grid-full.php:57
+msgid "AI Chatbots"
+msgstr ""
+
+#: patterns/services-grid-full.php:58
+msgid "Conversational AI bots for web, WhatsApp, and mobile — trained on your data, tuned to your brand, available 24/7 in Arabic and English."
+msgstr ""
+
+#: patterns/services-grid-full.php:60
+msgid "WhatsApp & web integration"
+msgstr ""
+
+#: patterns/services-grid-full.php:61
+msgid "Trained on your knowledge base"
+msgstr ""
+
+#: patterns/services-grid-full.php:62
+msgid "Lead capture & CRM push"
+msgstr ""
+
+#: patterns/services-grid-full.php:66
+msgid "Live in 5 days"
+msgstr ""
+
+#: patterns/services-grid-full.php:78
+msgid "AI Workflow Automation (n8n / Make)"
+msgstr ""
+
+#: patterns/services-grid-full.php:79
+msgid "Connect your entire tool stack and eliminate manual work. We design, build, and maintain automation pipelines using n8n and Make that run silently in the background."
+msgstr ""
+
+#: patterns/services-grid-full.php:81
+msgid "500+ app integrations"
+msgstr ""
+
+#: patterns/services-grid-full.php:82
+msgid "Error handling & alerting"
+msgstr ""
+
+#: patterns/services-grid-full.php:83
+msgid "Ongoing maintenance included"
+msgstr ""
+
+#: patterns/services-grid-full.php:87
+msgid "Live in 3 days"
+msgstr ""
+
+#: patterns/services-grid-full.php:99
+msgid "Custom GPT & LLM Solutions"
+msgstr ""
+
+#: patterns/services-grid-full.php:100
+msgid "Fine-tuned language models built on GPT-4, Claude, or open-source LLMs — trained on your domain data and deployed with your branding and security requirements."
+msgstr ""
+
+#: patterns/services-grid-full.php:102
+msgid "Domain-specific fine-tuning"
+msgstr ""
+
+#: patterns/services-grid-full.php:103
+msgid "Private deployment options"
+msgstr ""
+
+#: patterns/services-grid-full.php:104
+msgid "Arabic dialect support"
+msgstr ""
+
+#: patterns/services-grid-full.php:108
+msgid "Live in 14 days"
+msgstr ""
+
+#: patterns/services-grid-full.php:120
+msgid "Voice AI & Speech Systems"
+msgstr ""
+
+#: patterns/services-grid-full.php:121
+msgid "Arabic-fluent voice assistants and speech-to-text systems for call centres, IVR replacement, and voice-first interfaces. Trained for Saudi and Gulf dialects."
+msgstr ""
+
+#: patterns/services-grid-full.php:123
+msgid "Gulf Arabic dialect support"
+msgstr ""
+
+#: patterns/services-grid-full.php:124
+msgid "Real-time transcription"
+msgstr ""
+
+#: patterns/services-grid-full.php:125
+msgid "IVR & telephony integration"
+msgstr ""
+
+#: patterns/services-grid-full.php:129
+msgid "Live in 10 days"
+msgstr ""
+
+#: patterns/services-hero.php
+msgctxt "Pattern title"
+msgid "Services Hero"
+msgstr ""
+
+#: patterns/services-hero.php
+msgctxt "Pattern description"
+msgid "Hero for the Services archive page with animated dot grid, tag strip."
+msgstr ""
+
+#: patterns/services-hero.php:16
+msgid "What We Do"
+msgstr ""
+
+#: patterns/services-hero.php:18
+msgid "AI Services built for real business problems"
+msgstr ""
+
+#: patterns/services-hero.php:21
+msgid "From intelligent chatbots to full-stack AI automation — every solution we deliver is production-ready, Arabic-first, and designed to generate ROI within 30 days."
+msgstr ""
+
+#: patterns/services-hero.php:26
+msgid "See All Services"
+msgstr ""
+
+#: patterns/services-hero.php:29
+msgid "Book a Call"
+msgstr ""
+
+#: patterns/services-hero.php:34
+msgid "Service categories"
+msgstr ""
+
+#: patterns/single-service-body.php
+msgctxt "Pattern title"
+msgid "Single Service Body"
+msgstr ""
+
+#: patterns/single-service-body.php
+msgctxt "Pattern description"
+msgid "Service detail body — What's Included checklist + sticky summary card, 4-step timeline, 3 result metric cards."
+msgstr ""
+
+#: patterns/single-service-body.php:21
+msgid "What's Included"
+msgstr ""
+
+#: patterns/single-service-body.php:22
+msgid "Every engagement includes full design, development, testing, deployment, and a handover session. Here's exactly what you get:"
+msgstr ""
+
+#: patterns/single-service-body.php:26
+msgid "Discovery & scoping session"
+msgstr ""
+
+#: patterns/single-service-body.php:26
+msgid "A deep-dive call to map your requirements and define scope."
+msgstr ""
+
+#: patterns/single-service-body.php:30
+msgid "Custom architecture design"
+msgstr ""
+
+#: patterns/single-service-body.php:30
+msgid "Technical blueprint designed around your infrastructure."
+msgstr ""
+
+#: patterns/single-service-body.php:34
+msgid "Full build & integration"
+msgstr ""
+
+#: patterns/single-service-body.php:34
+msgid "Development, API connections, and QA testing."
+msgstr ""
+
+#: patterns/single-service-body.php:38
+msgid "Arabic & English configuration"
+msgstr ""
+
+#: patterns/single-service-body.php:38
+msgid "Full bilingual support tuned for your audience."
+msgstr ""
+
+#: patterns/single-service-body.php:42
+msgid "Deployment & go-live support"
+msgstr ""
+
+#: patterns/single-service-body.php:42
+msgid "We handle launch, monitoring, and first-week issue resolution."
+msgstr ""
+
+#: patterns/single-service-body.php:46
+msgid "Documentation & handover"
+msgstr ""
+
+#: patterns/single-service-body.php:46
+msgid "Full documentation and a recorded walkthrough for your team."
+msgstr ""
+
+#: patterns/single-service-body.php:58
+msgid "Starting from"
+msgstr ""
+
+#: patterns/single-service-body.php:60
+msgid "Fast deployment"
+msgstr ""
+
+#: patterns/single-service-body.php:61
+msgid "Bilingual support"
+msgstr ""
+
+#: patterns/single-service-body.php:62
+msgid "Ongoing maintenance"
+msgstr ""
+
+#: patterns/single-service-body.php:63
+msgid "Dedicated engineer"
+msgstr ""
+
+#: patterns/single-service-body.php:66
+msgid "Start This Project"
+msgstr ""
+
+#: patterns/single-service-body.php:69
+msgid "Have questions? Chat with us"
+msgstr ""
+
+#: patterns/single-service-body.php:81
+msgid "How It Works"
+msgstr ""
+
+#: patterns/single-service-body.php:82
+msgid "Four clear steps from conversation to deployed AI"
+msgstr ""
+
+#: patterns/single-service-body.php:89
+msgid "Discovery"
+msgstr ""
+
+#: patterns/single-service-body.php:90
+msgid "We learn your goals, data sources, and constraints in a focused 60-minute session."
+msgstr ""
+
+#: patterns/single-service-body.php:95
+msgid "Design"
+msgstr ""
+
+#: patterns/single-service-body.php:96
+msgid "We architect the solution and share a technical blueprint for your approval."
+msgstr ""
+
+#: patterns/single-service-body.php:101
+msgid "Build"
+msgstr ""
+
+#: patterns/single-service-body.php:102
+msgid "Development, integration, and testing — with daily updates so you're never in the dark."
+msgstr ""
+
+#: patterns/single-service-body.php:107
+msgid "Deploy"
+msgstr ""
+
+#: patterns/single-service-body.php:108
+msgid "Go live, monitor performance, and scale — your AI system is now earning its keep."
+msgstr ""
+
+#: patterns/single-service-body.php:117
+msgid "Results You Can Expect"
+msgstr ""
+
+#: patterns/single-service-body.php:118
+msgid "Real, measurable impact — not vague promises"
+msgstr ""
+
+#: patterns/single-service-body.php:123
+msgid "Reduction in support tickets"
+msgstr ""
+
+#: patterns/single-service-body.php:124
+msgid "AI handles routine queries so your team focuses on high-value work."
+msgstr ""
+
+#: patterns/single-service-body.php:128
+msgid "Faster customer response time"
+msgstr ""
+
+#: patterns/single-service-body.php:129
+msgid "Instant responses at any hour — no wait queues, no missed messages."
+msgstr ""
+
+#: patterns/single-service-body.php:132
+msgid "days"
+msgstr ""
+
+#: patterns/single-service-body.php:133
+msgid "ROI achieved within"
+msgstr ""
+
+#: patterns/single-service-body.php:134
+msgid "Most clients see positive return within the first month of deployment."
+msgstr ""
+
+#: patterns/single-service-faq.php
+msgctxt "Pattern title"
+msgid "Single Service FAQ"
+msgstr ""
+
+#: patterns/single-service-faq.php
+msgctxt "Pattern description"
+msgid "Accordion FAQ for service detail pages — 5 questions with smooth JS height animation."
+msgstr ""
+
+#: patterns/single-service-faq.php:15
+msgid "Frequently Asked Questions"
+msgstr ""
+
+#: patterns/single-service-faq.php:16
+msgid "Everything you need to know before getting started"
+msgstr ""
+
+#: patterns/single-service-faq.php:22
+msgid "How long does it take to deploy?"
+msgstr ""
+
+#: patterns/single-service-faq.php:26
+msgid "Most services are live within 3–14 days depending on complexity. AI chatbots can be ready in as little as 5 business days. We'll give you a precise timeline after the discovery call."
+msgstr ""
+
+#: patterns/single-service-faq.php:32
+msgid "Do I need technical knowledge to use this?"
+msgstr ""
+
+#: patterns/single-service-faq.php:36
+msgid "No. We handle all the technical complexity. You get a working system with a simple dashboard or interface. We also provide training for your team so you can manage and monitor it confidently."
+msgstr ""
+
+#: patterns/single-service-faq.php:42
+msgid "Can it be customised for my industry?"
+msgstr ""
+
+#: patterns/single-service-faq.php:46
+msgid "Absolutely. Every solution is built from scratch for your specific use case — we don't use generic templates. We've built for real estate, banking, healthcare, logistics, and e-commerce across the GCC."
+msgstr ""
+
+#: patterns/single-service-faq.php:52
+msgid "What languages does it support?"
+msgstr ""
+
+#: patterns/single-service-faq.php:56
+msgid "All solutions support Arabic (including Gulf dialects) and English by default. Enterprise plans can support up to 5+ additional languages including French, Urdu, and Hindi."
+msgstr ""
+
+#: patterns/single-service-faq.php:62
+msgid "What happens after launch?"
+msgstr ""
+
+#: patterns/single-service-faq.php:66
+msgid "We provide 14 days of post-launch support on all plans. Pro and Enterprise plans include ongoing maintenance, monthly performance reviews, and priority access to our engineering team."
+msgstr ""
+
+#: patterns/single-service-faq.php:74
+msgid "Still have questions?"
+msgstr ""
+
+#: patterns/single-service-faq.php:76
+msgid "Talk to us"
+msgstr ""
+
+#: patterns/single-service-hero.php
+msgctxt "Pattern title"
+msgid "Single Service Hero"
+msgstr ""
+
+#: patterns/single-service-hero.php
+msgctxt "Pattern description"
+msgid "Full-width hero for individual service pages — split layout with circuit SVG illustration."
+msgstr ""
+
+#: patterns/single-service-hero.php:19
+msgid "Breadcrumb navigation"
+msgstr ""
+
+#: patterns/single-service-hero.php:20
+msgid "Home"
+msgstr ""
+
+#: patterns/single-service-hero.php:36
+msgid "Get This Service"
+msgstr ""
+
+#: patterns/single-service-hero.php:39
+msgid "See Case Studies"
+msgstr ""
+
+#: patterns/single-service-hero.php:44
+msgid "Trust indicators"
+msgstr ""
+
+#: patterns/single-service-hero.php:45
+msgid "Avg. 7-day delivery"
+msgstr ""
+
+#: patterns/single-service-hero.php:46
+msgid "98% satisfaction"
+msgstr ""
+
+#: patterns/single-service-hero.php:47
+msgid "NDA available"
+msgstr ""
+
+#: patterns/testimonial.php
+msgctxt "Pattern title"
+msgid "Testimonial"
+msgstr ""
+
+#: patterns/testimonial.php
+msgctxt "Pattern description"
+msgid "Auto-rotating testimonial slider with star ratings and bilingual client quotes."
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Background"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Surface"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Surface Light"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Violet"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Cyan"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "White"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Muted"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Violet Dark"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Violet Light"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Cyan Dark"
+msgstr ""
+
+#: theme.json
+msgctxt "Gradient name"
+msgid "Violet to Cyan"
+msgstr ""
+
+#: theme.json
+msgctxt "Gradient name"
+msgid "Violet Depth"
+msgstr ""
+
+#: theme.json
+msgctxt "Gradient name"
+msgid "Violet Fade"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "Tiny"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "X-Small"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "Small"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "Medium"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "Regular"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "Large"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "X-Large"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "XX-Large"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Small"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Medium"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Large"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "X-Large"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "XX-Large"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Hero"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Inter"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Cairo"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Monospace"
+msgstr ""
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Header"
+msgstr ""
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Footer"
+msgstr ""
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "About"
+msgstr ""
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Services"
+msgstr ""
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Portfolio"
+msgstr ""
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Pricing"
+msgstr ""
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Contact"
+msgstr ""
